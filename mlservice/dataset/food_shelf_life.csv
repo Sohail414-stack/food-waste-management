@@ -1,0 +1,236 @@
+food_name,food_description,shelf_life_min_days,shelf_life_max_days,shelf_life_days
+Butter,,30.0,60.0,45.0
+Buttermilk,,7.0,14.0,10.5
+Cheese,"hard such as cheddar, swiss, block parmesan",180.0,180.0,180.0
+Cheese,parmesan; shredded or grated,360.0,360.0,360.0
+Cheese,"shredded; cheddar, mozzarella, etc.",30.0,30.0,30.0
+Cheese,processed slices,21.0,28.0,24.5
+Cheese,"soft such as brie, bel paese, goat",7.0,14.0,10.5
+Coffee creamer,liquid refrigerated,21.0,21.0,21.0
+Cottage cheese,,14.0,14.0,14.0
+Cream cheese,,14.0,14.0,14.0
+Cream,"whipping, ultrapasteurized",30.0,30.0,30.0
+Cream,half and half,3.0,4.0,3.5
+Cream,heavy,10.0,10.0,10.0
+Cream,light,7.0,7.0,7.0
+Dips,sour cream based,14.0,14.0,14.0
+Egg substitutes,liquid,7.0,7.0,7.0
+Eggnog,commercial,3.0,5.0,4.0
+Eggs,in shell,21.0,35.0,28.0
+Kefir,fermented milk,7.0,7.0,7.0
+Margarine,,180.0,180.0,180.0
+Whipped cream,aerosol can,21.0,28.0,24.5
+Whipped topping,aerosol can,90.0,90.0,90.0
+Whipped topping,tub,14.0,14.0,14.0
+Yogurt,,7.0,14.0,10.5
+Beef,"rib roast, bone-in",3.0,5.0,4.0
+Beef,"rib roast; boneless, rolled",3.0,5.0,4.0
+Beef,round or rump roast,3.0,5.0,4.0
+Beef,"tenderloin, whole",3.0,5.0,4.0
+Beef,"tenderloin, half",3.0,5.0,4.0
+Beef,"chuck roast, brisket",3.0,5.0,4.0
+Beef,steaks,3.0,5.0,4.0
+Beef,"stew, cubes",3.0,5.0,4.0
+Beef,short ribs,3.0,5.0,4.0
+Beef,ground,1.0,2.0,1.5
+Lamb,"leg, bone-in - small",3.0,5.0,4.0
+Lamb,"leg, bone-in - large",3.0,5.0,4.0
+Lamb,"leg; boneless, rolled",3.0,5.0,4.0
+Lamb,crown roast,3.0,5.0,4.0
+Lamb,shoulder roast or shank leg half,3.0,5.0,4.0
+Lamb,cubes for kabobs,3.0,5.0,4.0
+Lamb,ground,1.0,2.0,1.5
+Lamb,"chops, ribs, or loin",3.0,5.0,4.0
+Lamb,leg steaks,3.0,5.0,4.0
+Lamb,"stew meat, pieces",3.0,5.0,4.0
+Lamb,shanks,3.0,5.0,4.0
+Lamb,"breast, rolled",3.0,5.0,4.0
+Veal,"shoulder roast, boneless",3.0,5.0,4.0
+Veal,"leg rump or round roast, boneless",3.0,5.0,4.0
+Veal,"loin roast, bone-in",3.0,5.0,4.0
+Veal,ground,1.0,2.0,1.5
+Pork,"loin roast, bone-in",3.0,5.0,4.0
+Pork,"loin roast, boneless",3.0,5.0,4.0
+Pork,"loin chops, bone-in",3.0,5.0,4.0
+Pork,"loin chops, boneless",3.0,5.0,4.0
+Pork,crown roast - small,3.0,5.0,4.0
+Pork,crown roast - large,3.0,5.0,4.0
+Pork,tenderloin,3.0,5.0,4.0
+Pork,tenderloin medallions or loin cubes,3.0,5.0,4.0
+Goat,"tender whole cuts (legs, ribs, shoulder, loin)",3.0,5.0,4.0
+Goat,"less tender whole cuts (stew meat, riblets, shanks)",3.0,5.0,4.0
+Pork,ribs,3.0,5.0,4.0
+Pork,ground,1.0,2.0,1.5
+Pork,shoulder,3.0,5.0,4.0
+Pork,"loin, cubes",3.0,5.0,4.0
+Venison,"round, rump, loin, or rib roast",3.0,5.0,4.0
+Variety meats,"liver, tongue, chitterlings, etc.",1.0,2.0,1.5
+Goat,ground,1.0,2.0,1.5
+Bacon,,7.0,7.0,7.0
+Corned beef,in pouch with pickling juices,5.0,7.0,6.0
+Ham,canned (“keep refrigerated” label),180.0,270.0,225.0
+Ham,"fully cooked, bone-in, whole",7.0,7.0,7.0
+Ham,"fully cooked, bone-in, half",7.0,7.0,7.0
+Ham,"fully cooked, slices, half, or spiral cut",3.0,4.0,3.5
+Ham,"fully cooked, arm picnic shoulder, boneless",7.0,7.0,7.0
+Ham,"fully cooked, canned, boneless (refrigerated)",180.0,270.0,225.0
+Ham,"fully cooked, vacuum packed, boneless",14.0,14.0,14.0
+Ham,"fresh, cook-before-eating, bone-in, whole",7.0,7.0,7.0
+Ham,"fresh, cook-before-eating, bone-in, half",7.0,7.0,7.0
+Ham,"fresh, cook-before-eating, shank or butt portion, bone-in",7.0,7.0,7.0
+Ham,"fresh, cook-before-eating, arm picnic shoulder, boneless",7.0,7.0,7.0
+Ham,"fresh, cook-before-eating, shoulder roll (butt), boneless",7.0,7.0,7.0
+Ham,"fresh, uncooked, whole leg, bone-in",7.0,7.0,7.0
+Ham,"fresh, uncooked, whole leg, boneless",7.0,7.0,7.0
+Ham,"fresh, uncooked, half leg, bone-in",7.0,7.0,7.0
+Ham,country ham (whole or half),7.0,7.0,7.0
+Hot dogs,,14.0,14.0,14.0
+Sausage,raw bulk type or patties,1.0,2.0,1.5
+Sausage,"fully cooked smoked links, kielbasa",7.0,7.0,7.0
+Sausage,"hard, dry (pepperoni), sliced",14.0,21.0,17.5
+"Stuffed, raw pork chops",,1.0,2.0,1.5
+Raw kabobs with vegetables,,1.0,2.0,1.5
+Chicken,whole,1.0,2.0,1.5
+Turkey,whole,1.0,2.0,1.5
+Ground turkey or chicken,,1.0,2.0,1.5
+Chicken parts,"breast halves, bone-in",1.0,2.0,1.5
+Chicken parts,"breast halves, boneless",1.0,2.0,1.5
+Chicken parts,legs or thighs,1.0,2.0,1.5
+Turkey parts,"breast halves, bone-in",1.0,2.0,1.5
+Turkey parts,"breast halves, boneless",1.0,2.0,1.5
+Turkey parts,legs or thighs,1.0,2.0,1.5
+Duckling,"domestic or wild, whole",1.0,2.0,1.5
+Goose,"domestic or wild, whole",1.0,2.0,1.5
+Pheasant,"young, whole",1.0,2.0,1.5
+Quail,whole,1.0,2.0,1.5
+Capon,whole,1.0,2.0,1.5
+Cornish Hens,whole,1.0,2.0,1.5
+Giblets,,1.0,2.0,1.5
+Rotisserie chicken,,3.0,4.0,3.5
+Lean fish,"cod, flounder, haddock, halibut, sole, etc.",1.0,2.0,1.5
+Lean fish,"pollock, ocean perch, rockfish, sea trout.",1.0,2.0,1.5
+Fatty fish,"bluefish, catfish, mackerel, mullet, salmon, tuna, etc.",1.0,2.0,1.5
+Caviar,"fresh, in jar",7.0,28.0,17.5
+Scallops,,1.0,3.0,2.0
+"Shrimp, crayfish",,1.0,3.0,2.0
+Squid,,1.0,3.0,2.0
+"Shucked clams, mussels, and oysters",,3.0,10.0,6.5
+Crab meat,pasteurized,300.0,360.0,330.0
+Crab legs,"king, dungeness, snow",2.0,4.0,3.0
+"Live clams, mussels, crab, and oysters",,1.0,2.0,1.5
+Fresh whole lobster,live,1.0,1.0,1.0
+Fresh lobster tails,cooked,2.0,3.0,2.5
+"Fresh clams, mussels, oysters",,5.0,10.0,7.5
+Fresh whole lobster,frozen,1.0,2.0,1.5
+Herring,"glass packed, in wine sauce",120.0,180.0,150.0
+Fish,"hot smoked, air pack",14.0,45.0,29.5
+Fish,"hot smoked, vacuum pack",14.0,45.0,29.5
+Fish,"cold smoked, air pack",14.0,30.0,22.0
+Fish,"cold smoked, vacuum pack",21.0,30.0,25.5
+Tofu,,7.0,7.0,7.0
+Miso,,365.0,365.0,365.0
+Soy flour,full-fat,180.0,180.0,180.0
+Commercial brand vacuum-packed dinners,with USDA seal,14.0,14.0,14.0
+Hummus,"commercial (pasteurized, with preservatives)",90.0,90.0,90.0
+Luncheon meat or poultry,store-sliced,3.0,5.0,4.0
+Main dishes or meals,hot or refrigerated,3.0,4.0,3.5
+Olives,from olive bar,14.0,14.0,14.0
+Pate,,1.0,2.0,1.5
+Luncheon meat or poultry,pre-packaged,14.0,14.0,14.0
+Apples,,28.0,42.0,35.0
+Berries,"cherries, goose berries, lychee",7.0,7.0,7.0
+Berries,"blackberries, boysenberries, currant",3.0,6.0,4.5
+Blueberries,,7.0,14.0,10.5
+Citrus fruit,"lemon, lime, orange, grapefruit, tangerines, clementines",10.0,21.0,15.5
+Coconuts,fresh,14.0,21.0,17.5
+Cranberries,,60.0,60.0,60.0
+Dates,,360.0,360.0,360.0
+Grapes,,7.0,7.0,7.0
+Melons,,14.0,14.0,14.0
+"Papaya, mango, feijoa, passionfruit, casaha melon",,7.0,7.0,7.0
+Pomegranate,,30.0,90.0,60.0
+"Artichokes, whole",,7.0,14.0,10.5
+Asparagus,,3.0,4.0,3.5
+Bamboo shoots,,14.0,14.0,14.0
+Beans and peas,"green, fava, lima, soybean, wax, snow, sugar snap",3.0,5.0,4.0
+Beets,,7.0,14.0,10.5
+Bok choy,,2.0,3.0,2.5
+Broccoli and broccoli raab (rapini),,3.0,5.0,4.0
+Brussels sprouts,,3.0,5.0,4.0
+Cabbage,,7.0,14.0,10.5
+"Carrots, parsnips",,14.0,21.0,17.5
+Cauliflower,,3.0,5.0,4.0
+Celery,,7.0,14.0,10.5
+Corn on the cob,,1.0,2.0,1.5
+Cucumbers,,4.0,6.0,5.0
+Eggplant,,4.0,7.0,5.5
+Garlic,,3.0,14.0,8.5
+Ginger root,,14.0,21.0,17.5
+Greens,,1.0,4.0,2.5
+Herbs,,7.0,10.0,8.5
+Leeks,,7.0,14.0,10.5
+Lettuce,"iceberg, romaine",7.0,14.0,10.5
+Lettuce,"leaf, spinach",3.0,7.0,5.0
+Mushrooms,,3.0,7.0,5.0
+Okra,,2.0,3.0,2.5
+Onions,"yellow, white, red, etc.",60.0,60.0,60.0
+Onions,spring or green,7.0,7.0,7.0
+Peppers,,4.0,14.0,9.0
+Potatoes,,7.0,14.0,10.5
+Pumpkins,,90.0,150.0,120.0
+Radishes,,10.0,14.0,12.0
+Rhubarb,,3.0,7.0,5.0
+Rutabagas,,14.0,21.0,17.5
+Squash,summer and zucchini,4.0,5.0,4.5
+Squash,winter,30.0,90.0,60.0
+Tamarind,,180.0,180.0,180.0
+Taro,,2.0,3.0,2.5
+Turnips,,14.0,14.0,14.0
+Yuca/cassava,,3.0,3.0,3.0
+Horseradish,in jar,360.0,360.0,360.0
+Pesto,jarred,180.0,180.0,180.0
+Kale,,3.0,5.0,4.0
+Turkey bacon,,14.0,14.0,14.0
+Almonds ,shell,480.0,480.0,480.0
+Almonds ,no shell,240.0,240.0,240.0
+Cashews,no shell,180.0,180.0,180.0
+Macadamias,no shell,360.0,360.0,360.0
+Peanuts,shell,360.0,360.0,360.0
+Peanuts,no shell,360.0,360.0,360.0
+Pecans,shell,360.0,360.0,360.0
+Pecans,no shell,270.0,270.0,270.0
+Pistachios,shell or no shell,360.0,360.0,360.0
+Walnuts,shell or no shell,270.0,360.0,315.0
+Star fruit,,7.0,14.0,10.5
+Prickly pear ,,7.0,14.0,10.5
+Pitaya/dragon fruit,,14.0,21.0,17.5
+Strawberries,,2.0,3.0,2.5
+Raspberries,,2.0,3.0,2.5
+Cherries,,2.0,3.0,2.5
+Peanut butter,"commercially produced, containing hydrogenated fat or other stabilizers",360.0,360.0,360.0
+Peanut butter,natural,360.0,360.0,360.0
+Ricotta,,14.0,14.0,14.0
+Baby carrots,,28.0,28.0,28.0
+Jicama,fresh,14.0,21.0,17.5
+Kimchi,,180.0,360.0,270.0
+Kohlrabi,,7.0,7.0,7.0
+Watermelon,,3.0,4.0,3.5
+Cantaloupe,,5.0,15.0,10.0
+Honeydew,,3.0,4.0,3.5
+Relish,,270.0,270.0,270.0
+Tapenade,,270.0,270.0,270.0
+Flaxseed,ground,360.0,360.0,360.0
+Lemongrass,,7.0,9.0,8.0
+Turkey ,"pre-packaged, luncheon/deli meat",14.0,14.0,14.0
+Ham,"pre-packaged, luncheon/deli meat",14.0,14.0,14.0
+Salami ,"pre-packaged, luncheon/deli meat",14.0,14.0,14.0
+Chicken,"pre-packaged, luncheon/deli meat",14.0,14.0,14.0
+Canadian bacon,sliced,80.0,80.0,80.0
+Almond oil,,730.0,730.0,730.0
+String Cheese,,150.0,150.0,150.0
+Vegan Cheddar Cheese,,120.0,120.0,120.0
+Hot peppers,,7.0,7.0,7.0
+Bean sprouts,,5.0,10.0,7.5
+Swiss chard,,7.0,14.0,10.5
+Tortillas,corn,60.0,90.0,75.0
+Yuzu juice,,270.0,360.0,315.0
